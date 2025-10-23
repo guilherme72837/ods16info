@@ -1,0 +1,295 @@
+ 
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f7f9fb;
+  color: #1a1a1a;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+ 
+.topo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 8%;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  flex-wrap: wrap;
+}
+ 
+.imgods {
+  width: 70px;
+}
+ 
+.nav {
+  display: flex;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+ 
+.nav a {
+  text-decoration: none;
+  color: #0e2f3a;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+ 
+.nav a:hover {
+  color: #2a7da3;
+}
+ 
+ 
+.hero {
+  position: relative;
+  width: 100%;
+  height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+ 
+.bg-video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: -1;
+  filter: brightness(60%);
+}
+ 
+.textoimg {
+  color: #fff;
+  font-size: 50px;
+  font-weight: 100;
+  text-align: center;
+  z-index: 1;
+}
+ 
+ 
+.ods16, .instituicoes {
+  background-color: #fff;
+  margin: 60px 8%;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+ 
+.ods16 h2, .instituicoes h2 {
+  text-align: center;
+  color: #0e2f3a;
+  margin-bottom: 20px;
+  font-size: 25px;
+}
+ 
+.ods16 p, .instituicoes p {
+  font-size: 20px;
+  text-align: justify;
+  color: #333;
+}
+ 
+.logos-galeria {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  margin-top: 30px;
+}
+ 
+.logo-item {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #f0f0f0;
+  height: 80px;
+  width: 150px;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+ 
+.logo-item img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+ 
+.texto-logo {
+  padding: 5px 30px;
+  border: 2px solid #333;
+  border-radius: 8px;
+  background-color: #f0f0f0;
+  color: black;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+ 
+.texto-logo:hover {
+  background-color: rgb(204, 202, 202);
+  color: white;
+}
+ 
+ 
+.boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 60px;
+  margin: 60px 3%;
+}
+ 
+.box {
+  transition: background-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+  flex: 1 1 280px;
+  max-width: 340px;
+  background-color: #0e2f3a;
+  color: white;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 17px;
+}
+ 
+.box:hover {
+  background-color: #000000;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+  transform: translateY(-5px);
+}
+ 
+ 
+.feedback {
+  display: flex;
+  justify-content: center;
+  margin: 80px 0 70px 0;
+}
+ 
+.card {
+  background-color: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+ 
+.botaofala {
+  display: inline-block;
+  background-color: #2a7da3;
+  color: #fff;
+  padding: 12px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: background 0.3s;
+}
+ 
+.botaofala:hover {
+  background-color: #225e7a;
+}
+ 
+ 
+.rodape {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #0e2f3a;
+  color: white;
+  height: 5rem;
+  text-align: center;
+  padding: 0 20px;
+}
+ 
+ 
+ 
+@media (max-width: 1024px) {
+  .textoimg {
+    font-size: 40px;
+    padding: 0 20px;
+  }
+ 
+  .ods16, .instituicoes {
+    margin: 40px 5%;
+    padding: 30px;
+  }
+ 
+  .box {
+    font-size: 16px;
+  }
+}
+ 
+@media (max-width: 768px) {
+  .topo {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+ 
+  .nav {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+ 
+  .textoimg {
+    font-size: 32px;
+  }
+ 
+  .box {
+    font-size: 15px;
+  }
+ 
+  .ods16 h2, .instituicoes h2 {
+    font-size: 22px;
+  }
+ 
+  .ods16 p, .instituicoes p {
+    font-size: 18px;
+  }
+}
+ 
+@media (max-width: 480px) {
+  .textoimg {
+    font-size: 24px;
+  }
+ 
+  .imgods {
+    width: 50px;
+  }
+ 
+  .logo-item {
+    width: 120px;
+    height: 70px;
+  }
+ 
+  .botaofala {
+    width: 100%;
+    padding: 10px 0;
+  }
+ 
+  .boxes {
+    gap: 30px;
+  }
+ 
+  .box {
+    font-size: 14px;
+    padding: 20px;
+  }
+ 
+  .rodape {
+    font-size: 14px;
+    text-align: center;
+  }
+}
+ 
+ 
+ 
